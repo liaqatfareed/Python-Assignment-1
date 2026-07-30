@@ -12,3 +12,6 @@ print("status is=",status,type(status))
 print("numbers is =",numbers,type(numbers))
 print("student name =",student,type(student))
 
+
+print("hello message ")
+
